@@ -8,7 +8,7 @@
     },
     "menus": ["qmk_rgb_matrix"],
     "keycodes": ["qmk_lighting"],
-    "keycodes": ["qmk_midi"]
+    "keycodes": ["qmk_midi"],
     "layouts": {
         "keymap": [
             ["0,0\n\n\n\n\n\n\n\n\ne0",{"x":1},"0,2"],
